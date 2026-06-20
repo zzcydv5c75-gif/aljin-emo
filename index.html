@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ratfriend.exe</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1a2318;
+      color: #d8f0c7;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #a9e56b;
+      font-size: 2.5rem;
+    }
+
+    .subtitle {
+      color: #98af8b;
+      margin-bottom: 30px;
+    }
+
+    .photo {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 4px solid #4c6b40;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #253021;
+      border: 2px solid #4c6b40;
+      border-radius: 20px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    button {
+      background: #7ab84d;
+      color: #182114;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #94d662;
+    }
+
+    #message {
+      margin-top: 20px;
+      min-height: 40px;
+      color: #c8ff9a;
+      font-size: 1.1rem;
+    }
+
+    .rat {
+      position: fixed;
+      bottom: 15px;
+      right: 20px;
+      font-size: 2.5rem;
+      transition: transform 0.2s;
+    }
+
+    .rat:hover {
+      transform: scale(1.3) rotate(-10deg);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🐀 aljin-emo.com</h1>
+
+    <p class="subtitle">
+      certified sewer resident since 2010
+    </p>
+
+    <img src="IMG_4778.PNG" alt="friend photo" class="photo">
+
+    <div class="card">
+      <p>click stuff idk</p>
+
+      <button onclick="showMessage('favorite activity: kainin si boni'); playSound('clickSound')">
+        sikret file i guess..?
+      </button>
+
+      <button onclick="showMessage('pero aminin mo, madalas ka rin magpakantot dati?'); playSound('squeakSound')">
+        rat facts
+      </button>
+
+      <button onclick="showMessage('ewan ko tangina'); playSound('missionSound')">
+        mission
+      </button>
+
+      <div id="message"></div>
+    </div>
+
+  </div>
+
+  <div class="rat" onclick="showMessage('Aljin: o-ouch daddy..!!🐀')">
+    🐀
+  </div>
+
+  <script>
+    function showMessage(text) {
+      document.getElementById("message").textContent = text;
+    }
+    function playSound(id) {
+  const sound = document.getElementById(id);
+
+  sound.currentTime = 0; // lets users spam-click
+  sound.play();
+}
+  </script>
+<audio id="clickSound" src="x_bass6668-funny-meow-110120.mp3"></audio>
+<audio id="squeakSound" src="x_bass6668-funny-meow-110120.mp3"></audio>
+<audio id="missionSound" src="x_bass6668-funny-meow-110120.mp3"></audio>
+<div class="rat" onclick="showMessage('you poked the rat 🐀'); playSound('squeakSound')">
+  🐀
+</div>
+</body>
+</html>
